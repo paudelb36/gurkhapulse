@@ -54,10 +54,6 @@ export function Footer() {
           </div>
         </div>
         <div className="flex w-full flex-col items-center justify-between gap-6 pt-8 text-center md:flex-row md:pt-12 md:text-left">
-          <p className="text-sm text-emerald-100/60">
-            © {new Date().getFullYear()} GurkhaPulse Technology. All rights
-            reserved.
-          </p>
           <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-6">
             <p className="w-full text-sm text-emerald-100/60 sm:w-auto">
               Find us at:
@@ -78,6 +74,10 @@ export function Footer() {
               <FaPinterestP aria-hidden="true" className="h-6 w-6" />
             </SocialLink>
           </div>
+          <p className="text-sm text-emerald-100/60">
+            © {new Date().getFullYear()} GurkhaPulse Technology. All rights
+            reserved.
+          </p>
         </div>
       </div>
     </footer>
