@@ -21,13 +21,13 @@ export function Footer() {
             <FooterWordmark />
           </div>
           <h2 className="hidden w-full max-w-full bg-gradient-to-br from-emerald-50 to-emerald-500 bg-clip-text text-center text-[clamp(3.75rem,12vw,10.5rem)] font-black text-transparent uppercase opacity-20 select-none sm:block">
-            GurkhaPulse
+            GorkhaPulse
           </h2>
         </div>
         <div className="grid w-full grid-cols-1 gap-10 border-t border-emerald-100/10 pt-10 sm:gap-12 sm:pt-12 md:grid-cols-4">
           <div className="col-span-1 md:col-span-2">
             <h3 className="mb-6 text-xl font-bold text-white">
-              About GurkhaPulse
+              About GorkhaPulse
             </h3>
             <p className="max-w-sm leading-relaxed text-emerald-100/60">
               Premier digital solutions provider committed to excellence in web
@@ -48,7 +48,7 @@ export function Footer() {
             <h3 className="mb-6 text-lg font-bold text-white">Contact</h3>
             <ul className="space-y-4 text-emerald-100/60">
               <FooterContact icon={MapPin} text="Kathmandu, Nepal" />
-              <FooterContact icon={Mail} text="info@gurkhapulse.com" />
+              <FooterContact icon={Mail} text="info@Gorkhapulse.com" />
               <FooterContact icon={Phone} text="+977-9810185998" />
             </ul>
           </div>
@@ -75,7 +75,7 @@ export function Footer() {
             </SocialLink>
           </div>
           <p className="text-sm text-emerald-100/60">
-            © {new Date().getFullYear()} GurkhaPulse Technology. All rights
+            © {new Date().getFullYear()} GorkhaPulse Technology. All rights
             reserved.
           </p>
         </div>
@@ -100,7 +100,7 @@ function FooterLink({ label }: { label: string }) {
 function FooterWordmark() {
   return (
     <span className="bg-gradient-to-br from-emerald-50 to-emerald-500 bg-clip-text text-6xl font-black text-transparent uppercase opacity-20 select-none">
-      GurkhaPulse
+      GorkhaPulse
     </span>
   );
 }

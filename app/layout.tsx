@@ -15,9 +15,9 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "GurkhaPulse Technology | Building Digital Experiences",
+  title: "GorkhaPulse Technology | Building Digital Experiences",
   description:
-    "GurkhaPulse Technology builds digital experiences, web platforms, automation, and design systems for growth-focused brands.",
+    "GorkhaPulse Technology builds digital experiences, web platforms, automation, and design systems for growth-focused brands.",
 };
 
 export default function RootLayout({

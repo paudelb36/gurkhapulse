@@ -29,7 +29,7 @@ export function ContactFormSection() {
       `${formData.get("message") ?? ""}`,
     ].join("\n");
 
-    window.location.href = `mailto:info@gurkhapulse.com?subject=${encodeURIComponent(
+    window.location.href = `mailto:info@Gorkhapulse.com?subject=${encodeURIComponent(
       "New project brief",
     )}&body=${encodeURIComponent(body)}`;
   }
@@ -55,7 +55,7 @@ export function ContactFormSection() {
             </p>
             <div className="space-y-5 text-on-surface-variant">
               <ContactDetail icon={MapPin} text="Kathmandu, Nepal" />
-              <ContactDetail icon={Mail} text="info@gurkhapulse.com" />
+              <ContactDetail icon={Mail} text="info@Gorkhapulse.com" />
               <ContactDetail icon={Phone} text="+977-9810185998" />
             </div>
           </div>

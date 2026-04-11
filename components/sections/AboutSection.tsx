@@ -15,7 +15,7 @@ export function AboutSection() {
               We don&apos;t just build sites; we architect digital legacies.
             </h2>
             <p className="mb-6 text-base leading-relaxed text-on-surface-variant sm:text-lg">
-              GurkhaPulse Technology was founded on the principles of
+              GorkhaPulse Technology was founded on the principles of
               reliability and innovation. We combine the steadfast strength of
               our namesake with the dynamic pulse of modern technology.
             </p>

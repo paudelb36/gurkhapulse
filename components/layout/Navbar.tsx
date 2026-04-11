@@ -35,11 +35,11 @@ export function Navbar({ homePage = false }: NavbarProps) {
             onClick={() => setMenuOpen(false)}
           >
             <Image
-              alt="GurkhaPulse Logo"
+              alt="GorkhaPulse Logo"
               className="h-auto w-28 max-w-[calc(100vw-4.75rem)] sm:w-40 lg:w-60"
               height={40}
               priority
-              src="/gurkhapulse-logo.png"
+              src="/Gorkhapulse-logo.png"
               width={240}
             />
           </Link>
